@@ -4,7 +4,7 @@ The price API for Counter-Strike 2.
 
 Get the best data for the CS2 market through a single API. Live listings, bid and ask every ~5 minutes, OHLC history from 5m to 1d, and sale history back to 2013.
 
-[Website](https://cs2.sh/) · [Docs](https://cs2.sh/docs/introduction) · [Try Demo](https://cs2.sh/demo) · [Visual identity (PDF)](cs2sh-visual-identity.pdf)
+[Website](https://cs2.sh/) · [Docs](https://cs2.sh/docs/introduction) · [Try Demo](https://cs2.sh/demo) · [Walkthrough](#one-minute-walkthrough) · [Visual identity (PDF)](cs2sh-visual-identity.pdf)
 
 [![cs2.sh homepage with the pixel art desert](homepage-wide.png)](https://cs2.sh/)
 
@@ -27,6 +27,10 @@ The homepage opens on a pixel art desert. Below it, the background changes to `#
 [![The Broad Market Index and category charts](market.png)](https://cs2.sh/market)
 
 Project by [Open Mesa Corporation](https://openmesa.co/). Pixel art by [Luka](https://chunkypixel9.artstation.com/).
+
+## One-minute walkthrough
+
+[Watch on Wistia](https://cs2sh.wistia.com/medias/w04gzra0wh) · [Download MP4](https://github.com/open-mesa/cs2sh-media/releases/download/walkthrough-2026-12/cs2.sh-demo.mp4) · [Chapters, poster and checksums](https://github.com/open-mesa/cs2sh-media/releases/tag/walkthrough-2026-12)
 
 ## Logo and screenshots
 
