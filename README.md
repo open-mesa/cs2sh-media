@@ -12,6 +12,8 @@ Get the best data for the CS2 market through a single API. Live listings, bid an
 
 The square icon shows the chicken on its own. On the [homepage](https://cs2.sh/), it sits next to the cs2.sh wordmark. Hover over the logo or focus it with the keyboard and the chicken flaps its wings, leaving a rainbow behind it. The same rainbow appears in link previews.
 
+[Watch the six-second animation](https://cs2sh.wistia.com/medias/fvvbcnd5ev) · [Download MP4](https://github.com/open-mesa/cs2sh-media/releases/download/logo-2026-12/cs2.sh-logo.mp4) · [Still frame and checksums](https://github.com/open-mesa/cs2sh-media/releases/tag/logo-2026-12)
+
 | [Icon](icon.png) | [Link preview](social-preview.png) |
 | :---: | :---: |
 | <img src="icon.png" width="144" alt="cs2.sh pixel art chicken"> | <img src="social-preview.png" width="450" alt="The chicken and its rainbow above the cs2.sh tagline"> |
