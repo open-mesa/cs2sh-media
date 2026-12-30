@@ -30,9 +30,12 @@ Project by [Open Mesa Corporation](https://openmesa.co/). Pixel art by [Luka](ht
 
 ## Logo and screenshots
 
-| PNG | Size in pixels |
+| File | Size in pixels |
 | --- | --- |
 | [Transparent icon](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/icon.png) | 192 x 192 |
+| [Vector icon (SVG)](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/icon.svg) | Scalable |
+| [Wordmark for light backgrounds](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/wordmark.png) | 1200 x 256 |
+| [Wordmark for dark backgrounds](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/wordmark-light.png) | 1200 x 256 |
 | [Square logo](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/logo.png) | 576 x 576 |
 | [Social preview](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/social-preview.png) | 1200 x 630 |
 | [Homepage](https://raw.githubusercontent.com/open-mesa/cs2sh-media/main/homepage.png) | 2400 x 1800 |
